@@ -1,0 +1,6 @@
+sample_id,matrix,analyte,result_mg_L,method
+S-01,aqueous,toluene,12.4,GC-FID
+S-02,organic,toluene,8.9,GC-FID
+S-03,aqueous,benzene,0.7,GC-MS
+S-04,aqueous,toluene,15.1,GC-FID
+S-05,organic,xylene,22.8,GC-MS

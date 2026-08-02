@@ -1,0 +1,11 @@
+Glassware Cleaning Protocol
+
+Rinse three times with deionised water before any solvent is introduced.
+Acetone is used for the final rinse on all borosilicate items.
+
+Items showing residue after two cycles are set aside for base bath
+treatment rather than repeated rinsing.
+
+Drying: 105 degrees Celsius for a minimum of two hours. Volumetric
+glassware is air dried only, never oven dried, because heat changes
+the calibrated volume.
